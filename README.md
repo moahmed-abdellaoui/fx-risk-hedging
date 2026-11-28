@@ -17,6 +17,35 @@ program for the next quarter.
   needs a Microsoft sign-in with access to the report.
 - `slides/apo_hedging_proposal.pptx`: the presentation to the company.
 
+## Dashboard
+
+The Power BI report has seven pages. These are static images of it.
+
+![Overview of imports, exports, gains and losses, and net exposure](dashboard/pages/1_overview.png)
+
+<details>
+<summary>The other six pages</summary>
+
+**Transactions**
+![Transactions](dashboard/pages/2_transactions.png)
+
+**Mid-market rates**
+![Mid-market rates](dashboard/pages/3_mid_market_rates.png)
+
+**FX exposure by quarter**
+![FX exposure](dashboard/pages/4_fx_exposure.png)
+
+**Risk measures**
+![Risk measures](dashboard/pages/5_risk_measures.png)
+
+**Correlation analysis**
+![Correlation analysis](dashboard/pages/6_correlation.png)
+
+**Hedging**
+![Hedging](dashboard/pages/7_hedging.png)
+
+</details>
+
 ## Method
 
 1. **Exposure.** Daily net exposure per currency (inflows minus outflows), converted to TND,
@@ -39,7 +68,7 @@ program for the next quarter.
 
 ## Main result
 
-The zero-cost collar was the best option: no upfront cost, the lowest expected loss
+In the final presentation, the zero-cost collar came out best: no upfront cost, the lowest expected loss
 (TND 26,021) and the highest probability of a gain (33%) across the simulated scenarios.
 
 ## Note
