@@ -13,6 +13,8 @@ program for the next quarter.
   FX exposure, VaR, correlations, the Monte Carlo simulation, forwards and options.
 - `dashboard/fx_risk_dashboard.pbix`: the Power BI dashboard (open with Power BI Desktop).
   `fx_risk_dashboard_static.pdf` is a static copy.
+  The [online version](https://app.powerbi.com/links/dKQH3Ht9DC?ctid=dbd6664d-4eb9-46eb-99d8-5c43ba153c61&pbi_source=linkShare)
+  needs a Microsoft sign-in with access to the report.
 - `slides/apo_hedging_proposal.pptx`: the presentation to the company.
 
 ## Method
